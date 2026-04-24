@@ -1,0 +1,21 @@
+{
+  "name": "animora-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.9.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "check": "pnpm -r typecheck",
+    "dev": "pnpm --filter @animora/docs dev",
+    "dev:docs": "pnpm --filter @animora/docs dev",
+    "dev:playground": "pnpm --filter @animora/playground dev"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

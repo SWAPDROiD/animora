@@ -1,0 +1,20 @@
+{
+  "name": "animora",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./react": "./react/index.ts",
+    "./core": "./core/index.ts",
+    "./plugins": "./plugins/index.ts"
+  },
+  "dependencies": {
+    "@animora/core": "workspace:*",
+    "@animora/plugins": "workspace:*",
+    "@animora/react": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}
+

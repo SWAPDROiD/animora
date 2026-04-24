@@ -1,0 +1,18 @@
+{
+  "name": "@animora/examples",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "dependencies": {
+    "@animora/core": "workspace:*",
+    "@animora/react": "workspace:*",
+    "animora": "workspace:*",
+    "react": "^19.1.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}
